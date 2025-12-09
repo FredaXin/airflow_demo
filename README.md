@@ -29,5 +29,5 @@ The workflow consists of three main stages:
 - **DAG Diagram**
 ![Airflow DAG Diagram](images/DAG_diagram.png)
 
-- **Final Station Report Table
+- **Final Station Report Table**
 ![Airflow DAG Diagram](images/final_table.png)

@@ -118,5 +118,5 @@ with DAG(
         }
     )
 
-    # --- Define Task Dependencies ---
+    # Define Task Dependencies
     create_staging_table >> create_summary_view >> create_final_report_table
