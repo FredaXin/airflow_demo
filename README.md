@@ -1,4 +1,4 @@
-# Demo - NYC Citi Bike Station Data Pipeline (Big QU)
+# Demo - NYC Citi Bike Station Data Pipeline (Airflow, BigQuery, GCP)
 This project deploys an ETL pipeline using Apache Airflow and Google BigQuery. It processes current metadata of NYC's Citi Bike stations.
 The pipeline transforms raw station data into a report on station status and capacity.
 
